@@ -1,0 +1,45 @@
+<h3>Team Information</h3>
+
+<table style="
+    width: 15cm;
+    height: 10cm;
+    border-collapse: collapse;
+    text-align: center;
+">
+
+    <tr>
+        <th style="border:1px solid black;">Sr No.</th>
+        <th style="border:1px solid black;">Name</th>
+        <th style="border:1px solid black;">SRN</th>
+        <th style="border:1px solid black;">Roll No.</th>
+    </tr>
+
+    <tr>
+        <td style="border:1px solid black;">1</td>
+        <td style="border:1px solid black;">Ningangouda M Borashetti</td>
+        <td style="border:1px solid black;">01FE26BEC238</td>
+        <td style="border:1px solid black;">1637</td>
+    </tr>
+
+    <tr>
+        <td style="border:1px solid black;">2</td>
+        <td style="border:1px solid black;">Anirvan Chaturacharimath</td>
+        <td style="border:1px solid black;">01FE26BEC047</td>
+        <td style="border:1px solid black;">1604</td>
+    </tr>
+
+    <tr>
+        <td style="border:1px solid black;">3</td>
+        <td style="border:1px solid black;">Neelkant Karchi</td>
+        <td style="border:1px solid black;">01FE26BEC095</td>
+        <td style="border:1px solid black;">1666</td>
+    </tr>
+
+    <tr>
+        <td style="border:1px solid black;">4</td>
+        <td style="border:1px solid black;">Vibhashree Jannu</td>
+        <td style="border:1px solid black;">01FE26BEC087</td>
+        <td style="border:1px solid black;">1659</td>
+    </tr>
+
+</table>
