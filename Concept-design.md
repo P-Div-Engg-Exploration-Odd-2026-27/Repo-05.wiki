@@ -9,18 +9,14 @@
 | 5 | Robot should move backward | Drive all four mecanum wheels in reverse |
 | 6 | Robot should move left/right | Implement mecanum wheel motion for lateral movement |
 | 7 | Robot should rotate | Control wheel speeds in opposite directions for rotation |
-| 8 | Robot should move at about 10 cm/s | Measure and control wheel speed using feedback |
-| 9 | Robot's head should look toward my hand | Control the SG90 servo according to hand position |
-| 10 | Head should turn up to 90° | Limit servo movement to approximately ±45° |
-| 11 | Robot should not fall from the desk | Detect a desk edge using downward-facing distance sensors |
-| 12 | Robot should automatically stop at the edge | Give edge detection the highest movement priority |
-| 13 | Robot should have expressive eyes | Display animated eyes on an OLED |
-| 14 | Robot should blink naturally | Program periodic eye-blinking animations |
-| 15 | Robot should look sleepy while charging | Detect charging state and display sleeping/snoozing animation |
-| 16 | Robot should show the current time | Obtain and display time using an RTC |
-| 17 | Robot should make cute sounds | Generate programmed audio feedback using a buzzer/speaker |
-| 18 | Robot should charge my devices | Provide suitable charging outputs for phone, AirPods, and smartwatch |
-| 19 | Robot should be rechargeable and usable safely | Manage battery charging, power distribution, and battery protection |
+| 8 | Robot's head should look toward my hand | Control the SG90 servo according to hand position |
+| 9 | Head should turn up to 90° | Limit servo movement to approximately ±45° |
+| 10 | Robot should not fall from the desk | Detect a desk edge using downward-facing distance sensors |
+| 11 | Robot should automatically stop at the edge | Give edge detection the highest movement priority |
+| 12 | Robot should have expressive eyes | Display animated eyes on an OLED|
+| 13 | Robot should make sounds | Generate programmed audio feedback using a buzzer/speaker |
+| 14 | Robot should charge my devices | Provide suitable charging outputs for phone, AirPods, and smartwatch |
+| 15 | Robot should be rechargeable and usable safely | Manage battery charging, power distribution, and battery protection |
 
 
 
