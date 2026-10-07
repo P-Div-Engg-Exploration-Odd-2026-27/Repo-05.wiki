@@ -15,8 +15,7 @@
 | 11 | Robot should automatically stop at the edge | Give edge detection the highest movement priority |
 | 12 | Robot should have expressive eyes | Display animated eyes on an OLED|
 | 13 | Robot should make sounds | Generate programmed audio feedback using a buzzer/speaker |
-| 14 | Robot should charge my devices | Provide suitable charging outputs for phone, AirPods, and smartwatch |
-| 15 | Robot should be rechargeable and usable safely | Manage battery charging, power distribution, and battery protection |
+| 14 | Robot should be rechargeable and usable safely | Manage battery charging, power distribution, and battery protection |
 
 
 
