@@ -1,36 +1,36 @@
 # Hand Gesture-Controlled Desktop Companion Robot
 
-A lightweight, user-friendly, and interactive touchless desktop companion robot designed for entertainment, desk organization, and utility applications.
+The objective of this project is to design an automatic, hand gesture-controlled desktop companion robot primarily intended for entertainment, desk organization, and interactive utility. The system provides a simple, touchless, and user-friendly control interface while doubling as a functional desk organizer.
 
----
+## Functions
 
-## 🎯 Objectives
-The objective of this project is to design an automatic, hand gesture-controlled desktop companion robot. The system provides a simple, touchless, and user-friendly control interface while doubling as a functional desk organizer.
+**Gesture Tracking:** The design includes a specialized processing module and sensor array interface for real-time proximity and hand gesture tracking.
 
----
+**Responsive Articulation:** The robot detects hand position vectors and dynamically rotates its head assembly in the corresponding direction using an active servo link.
 
-## ⚙️ Core Functions
+**Omnidirectional Locomotion:** The mobility framework drives the chassis toward or away by using chain/belt like wheels of tankers.
 
-*   **Gesture Tracking:** Includes a specialized processing module and sensor array interface for real-time proximity and hand gesture tracking.
-*   **Responsive Articulation:** Detects hand position vectors and dynamically rotates its head assembly in the corresponding direction using an active servo link.
-*   **Omnidirectional Locomotion:** The mobility framework drives the chassis toward or away from the user by using chain/belt-like wheels similar to those of tankers.
-*   **Surface Compatibility:** The mechanical drivetrain operates effectively on smooth, flat desk surfaces.
+**Surface Compatibility:** The mechanical drivetrain operates effectively on smooth, flat desk surfaces.
 
----
+## Problem Definition Summary
 
-## 📊 Problem Definition Summary
-The companion robot is engineered for desktop entertainment and interactive utility. Operating on flat surfaces, the bot translates detected hand gestures within a **10–30 cm range** into real-time physical actions. 
+The objective of this project is to design a lightweight, user-friendly hand gesture-controlled companion robot for desktop entertainment and interactive utility. The robot will be developed within a strict budget of **₹2,200**, maintaining a small footprint of **100x130x90 mm**. It features a target battery life of **1 hour**. Operating effectively on smooth, flat desk surfaces, it detects hand gestures within a **10–30 cm range** with a minimum **90% accuracy threshold**. The bot translates these gestures into real-time physical actions: rotating its head assembly toward the user, utilizing its omnidirectional drivetrain to follow movements seamlessly, and responding dynamically within **2 seconds** to user presence.
 
-It responds dynamically within **2 seconds** of sensing user presence, seamlessly rotating its head assembly toward the user and utilizing its omnidirectional drivetrain to follow movements with a minimum tracking accuracy threshold of **90%**.
+## Applications
 
----
+Educational demonstration of gesture recognition and robotics
 
-## 🛠️ Project Constraints
+Robotics and automation training
 
-| Constraint Category | Target Specification |
-| :--- | :--- |
-| 💰 **Budget** | Total prototype development cost must not exceed **₹2,200**. |
-| 📏 **Dimensions** | Compact physical footprint of **100 mm (W) × 130 mm (L) × 90 mm (H)**. |
-| 🔍 **Detection Workspace** | Optimal range of **10 cm to 30 cm** using an infrared sensor array (**ADPS 9960** and **ESP32 With Cam**). |
-| 🔋 **Power Dynamics** | Requires an operational battery runtime of approximately **1 hour**. |
-| 🎯 **Reliability Target** | Firmware tracking must achieve at least **90% accuracy** in recognizing defined directional hand movements. |
+Search and inspection in uneven terrain
+
+Companion/assistance robotic concept development
+
+## Some basic components of the robot
+
+| Sl. No. | Component | Description |
+| :---: | :--- | :--- |
+| 1 | **ESP32 with Cam** | Functions as the main control and tracking unit for parsing visual inputs. |
+| 2 | **ADPS 9960** | Infrared sensor array module optimized for close-range touchless hand gesture tracking. |
+| 3 | **Servo Links** | Provides active, responsive mechanical articulation for rotating the head assembly. |
+| 4 | **Tank Drivetrain** | Uses a chain/belt wheel layout to facilitate robust omnidirectional tracking on desks. |
