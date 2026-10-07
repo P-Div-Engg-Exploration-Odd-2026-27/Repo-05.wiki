@@ -51,3 +51,4 @@ The **ESP32 / Arduino microcontroller** functions as the central control unit.
 | 6 | 18650 Battery | High-density rechargeable power cell configuration for cordless operation. |
 | 7 | USB Wired Port | Standard localized interface for power delivery and system charging. |
 | 8 | Buzzer/Beeper | Audio indicator module providing operational status alerts and sound cues. |
+| 9 | Screen | To display the interactive eyes expression. |
