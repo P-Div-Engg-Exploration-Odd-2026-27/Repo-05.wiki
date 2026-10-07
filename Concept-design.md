@@ -33,3 +33,5 @@ To implement our core operations, Team 5 evaluated multiple working mechanisms b
 | **Rotating Head** | **SG90 Servo** | Brushless Motor | Stepper Motor | Direct Drive |
 | **Hand Tracking**| **IR Array Sensors**| Ultrasonic Transducer| Time of Flight (ToF) | ADPS9960 Gesture |
 | **Power Storage**| **18650 Battery** | Li-Po battery | CUBONIC GaN Charging Hub | Power bank |
+
+<img width="896" height="1200" alt="WhatsApp Image 2026-10-07 at 4 31 41 PM" src="https://github.com/user-attachments/assets/5206549e-79ac-4d24-a1eb-40e586c9c8e0" />
