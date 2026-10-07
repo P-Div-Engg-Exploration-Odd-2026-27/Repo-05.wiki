@@ -6,7 +6,7 @@ To implement our core operations, Team 5 evaluated multiple working mechanisms b
 | Subfunction | Option/Means 1 | Option/Means 2 | Option/Means 3 | Option/Means 4 |
 | :--- | :--- | :--- | :--- | :--- |
 | **Movement** | **Mecanum Wheels** | Tank Treads / Belts | Standard Wheels | Four legged gait system |
-| **Charging** | USB Wired Port |  Wireless Pad | Magnetic Coupling | 
+| **Charging** | **USB Wired Port** |  Wireless Pad | Magnetic Coupling | 
 | **Sound** | **Buzzer/Beeper** | Audio Speaker | Synth Module | Siren |
 | **Drive Motors** | **BO Motor** | DC Motor | Stepper Motor | Continuous Servo |
 | **Rotating Head** | **SG90 Servo** | Brushless Motor | Stepper Motor | Direct Drive |
