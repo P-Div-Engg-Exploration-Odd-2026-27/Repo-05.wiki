@@ -4,7 +4,7 @@ The Mecanum Wheeled Robot is an advanced robotic system designed to achieve omni
 
 ---
 
-## ⚙️ Movement (Locomotion) System
+## Movement (Locomotion) System
 
 The robot uses a **four-wheel Mecanum drive mechanism** in which each wheel moves independently to achieve highly agile omnidirectional locomotion.
 * **Actuators:** The wheels are driven by BO (Battery Operated) Motors, which provide high-torque, controlled angular motion.
@@ -12,7 +12,7 @@ The robot uses a **four-wheel Mecanum drive mechanism** in which each wheel move
 
 ---
 
-## 🔍 Hand Tracking & Automation System
+## Hand Tracking & Automation System
 
 To support intuitive interaction and navigation, the machine is equipped with an **IR Array Sensor system** that enables reactive movements.
 1. The sensor array continuously reads changes in proximity, tracking human hand gestures and presence.
@@ -21,7 +21,7 @@ To support intuitive interaction and navigation, the machine is equipped with an
 
 ---
 
-## 🧠 Control & Operation System
+## Control & Operation System
 
 The **ESP32 / Arduino microcontroller** functions as the central control unit.
 * It receives input signals from the IR array sensors and processes them to control the BO drive motors and the SG90 servo head in real time.
@@ -30,7 +30,7 @@ The **ESP32 / Arduino microcontroller** functions as the central control unit.
 
 ---
 
-## 🚀 Applications
+## Applications
 
 * Educational demonstration of omnidirectional movement and kinematics
 * Robotics and automation training
@@ -39,7 +39,7 @@ The **ESP32 / Arduino microcontroller** functions as the central control unit.
 
 ---
 
-## 🛠️ Some basic components of the robot
+## Some basic components of the robot
 
 | Sl. No. | Component | Description |
 | :---: | :--- | :--- |
