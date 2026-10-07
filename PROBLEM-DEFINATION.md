@@ -5,7 +5,7 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 ### FUNCTIONS
 * **Gesture Tracking:** The design includes a specialized processing module and sensor array interface for real-time proximity and hand gesture tracking.
 * **Responsive Articulation:** The robot detects hand position vectors and dynamically rotates its head assembly in the corresponding direction using an active servo link.
-* **Omnidirectional Locomotion:** The mobility framework drives the chassis toward or aw.
+* **Omnidirectional Locomotion:** The mobility framework drives the chassis toward or away by using chain/belt like wheels of tankers.
 
 * **Surface Compatibility:** The mechanical drivetrain operates optimally on smooth, flat indoor surfaces such as office desks and tabletops.
 
