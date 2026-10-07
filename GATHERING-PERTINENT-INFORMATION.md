@@ -47,8 +47,8 @@ The **ESP32 / Arduino microcontroller** functions as the central control unit.
 | 2 | Mecanum Wheels | Allows full omnidirectional movement including strafing sideways. |
 | 3 | BO Motors | High-torque DC drive motors used to power individual wheels. |
 | 4 | SG90 Servo | Compact actuator used for precise rotating head movements. |
-| 5 | IR Array Sensors | Sensor suite utilized for gesture tracking and hand interaction. |
-| 6 | 18650 Battery | High-density rechargeable power cell configuration for cordless operation. |
+| 5 | IR Array Sensors/ADPS 9960 | Sensor suite utilized for gesture tracking and hand interaction. |
+| 6 | 18650 Battery/Power Bank | High-density rechargeable power cell configuration for cordless operation. |
 | 7 | USB Wired Port | Standard localized interface for power delivery and system charging. |
 | 8 | Buzzer/Beeper | Audio indicator module providing operational status alerts and sound cues. |
 | 9 | Screen | To display the interactive eyes expression. |
