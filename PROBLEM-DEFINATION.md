@@ -1,4 +1,3 @@
-# PROBLEM DEFINITION
 
 ### OBJECTIVES
 Design an **automatic, hand gesture-controlled desktop companion robot** primarily intended for entertainment, desk organization, and interactive utility. The system provides a **simple, touchless, and user-friendly control interface** while doubling as a functional desk organizer featuring an integrated device charging compartment.
