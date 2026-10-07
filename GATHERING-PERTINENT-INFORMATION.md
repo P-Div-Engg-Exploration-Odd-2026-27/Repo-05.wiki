@@ -36,5 +36,3 @@ Companion/assistance robotic concept development
 | 11 | **Voltage Regulator / Power Module** | — | Converts battery voltage to the required voltage for the electronics | — |
 | 12 | **Power Switch** | Switch mount | Turns the robot ON and OFF | — |
 | 13 | **Tank Track System – 2 Tracks** | Tracks, drive wheels and idler wheels | Provides stable movement and differential steering | — |
-| 14 | — | **3D-Printed Chassis – 10 × 13 × 9 cm** | Holds and supports the electronic and mechanical components | — |
-| 15 | — | **3D-Printed Rotating Head** | Holds the camera, OLED and head-rotation mechanism | — |
