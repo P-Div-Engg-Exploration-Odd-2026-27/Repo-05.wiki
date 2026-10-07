@@ -19,13 +19,6 @@ Companion/assistance robotic concept development
 
 ## Some basic components of the robot
 
-| Sl. No. | Component | Description |
-| :---: | :--- | :--- |
-| 1 | **ESP32 with Cam** | Functions as the main control and tracking unit for parsing visual inputs. |
-| 2 | **ADPS 9960** | Infrared sensor array module optimized for close-range touchless hand gesture tracking. |
-| 3 | **Servo Links** | Provides active, responsive mechanical articulation for rotating the head assembly. |
-| 4 | **Tank Drivetrain** | Uses a chain/belt wheel layout to facilitate robust omnidirectional tracking on desks. |
-
 
 
 | SI No. | Components / Parts Used - Electronics | Components / Parts Used - Mechanical | Mechanism / Working Principle Identified | Links |
