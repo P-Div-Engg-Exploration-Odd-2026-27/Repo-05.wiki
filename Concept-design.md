@@ -30,7 +30,7 @@ To implement our core operations, Team 5 evaluated multiple working mechanisms b
 | **Sound** | **Buzzer/Beeper** | Audio Speaker | Synth Module | Siren |
 | **Drive Motors** | **BO Motor** | DC Motor | Stepper Motor | Continuous Servo |
 | **Rotating Head** | **SG90 Servo** | Brushless Motor | Stepper Motor | Direct Drive |
-| **Hand Tracking**| **IR Array Sensors**| Ultrasonic Transducer| Time of Flight (ToF) | ADPS9960 Gesture |
+| **Hand Tracking**| **IR Array Sensors**| ESP 32 CAM | Time of Flight (ToF) | ADPS9960 Gesture |
 | **Power Storage**| **18650 Battery** | Li-Po battery | AA BATTERY | AAA BATTERY |
 
 <img width="600" height="900" alt="WhatsApp Image 2026-10-07 at 4 31 41 PM" src="https://github.com/user-attachments/assets/5206549e-79ac-4d24-a1eb-40e586c9c8e0" />
