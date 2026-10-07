@@ -19,3 +19,19 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 
 ### PROBLEM DEFINITION SUMMARY
 The objective of this project is to design a lightweight, user-friendly hand gesture-controlled companion robot for desktop entertainment and interactive utility. The robot will be developed within a strict budget of **₹2,200**, maintaining a small footprint of **120x150x85 mm** to avoid cluttering workspaces while incorporating a structural top charging compartment for small devices. It features a target battery life of **1 hour** with a fast-charging window under **40 minutes**. Operating effectively on smooth, flat desk surfaces, it detects hand gestures within a **10–30 cm** range with a minimum **90% accuracy threshold**. The bot translates these gestures into real-time physical actions: rotating its head assembly toward the user, utilizing its omnidirectional drivetrain to follow movements seamlessly, and responding dynamically within **2 second** to user presence.
+
+
+# 2. GATHERING PERTINENT INFORMATION
+
+## 🔍 Morphological Analysis Matrix
+To implement our core operations, Team 5 evaluated multiple working mechanisms before settling on our active component baseline:
+
+| Subfunction | Option/Means 1 | Option/Means 2 | Option/Means 3 | Option/Means 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Movement** | **Mecanum Wheels** | Tank Treads / Belts | Standard Wheels | Four legged gait system |
+| **Charging** | **USB Wired Port** |  Wireless Pad | Magnetic Coupling | 
+| **Sound** | **Buzzer/Beeper** | Audio Speaker | Synth Module | Siren |
+| **Drive Motors** | **BO Motor** | DC Motor | Stepper Motor | Continuous Servo |
+| **Rotating Head** | **SG90 Servo** | Brushless Motor | Stepper Motor | Direct Drive |
+| **Hand Tracking**| **IR Array Sensors**| Ultrasonic Transducer| Time of Flight (ToF) | ADPS9960 Gesture |
+| **Power Storage**| **18650 Battery** | Li-Po battery | CUBONIC GaN Charging Hub | Power bank |
