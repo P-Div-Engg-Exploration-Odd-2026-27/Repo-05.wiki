@@ -30,7 +30,7 @@
 
     <tr>
         <td style="border:1px solid black;">3</td>
-        <td style="border:1px solid black;">Neelkant Karchi</td>
+        <td style="border:1px solid black;">Neelkanth Karchi</td>
         <td style="border:1px solid black;">01FE26BEC095</td>
         <td style="border:1px solid black;">1666</td>
     </tr>
