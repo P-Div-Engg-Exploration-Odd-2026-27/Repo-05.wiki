@@ -21,8 +21,6 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 The objective of this project is to design a lightweight, user-friendly hand gesture-controlled companion robot for desktop entertainment and interactive utility. The robot will be developed within a strict budget of **₹2,200**, maintaining a small footprint of **120x150x85 mm** to avoid cluttering workspaces while incorporating a structural top charging compartment for small devices. It features a target battery life of **1 hour** with a fast-charging window under **40 minutes**. Operating effectively on smooth, flat desk surfaces, it detects hand gestures within a **10–30 cm** range with a minimum **90% accuracy threshold**. The bot translates these gestures into real-time physical actions: rotating its head assembly toward the user, utilizing its omnidirectional drivetrain to follow movements seamlessly, and responding dynamically within **2 second** to user presence.
 
 
-# 2. GATHERING PERTINENT INFORMATION
-
 ## 🔍 Morphological Analysis Matrix
 To implement our core operations, Team 5 evaluated multiple working mechanisms before settling on our active component baseline:
 
