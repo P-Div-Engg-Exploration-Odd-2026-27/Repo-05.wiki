@@ -13,4 +13,5 @@ To implement our core operations, Team 5 evaluated multiple working mechanisms b
 | **Hand Tracking**| **IR Array Sensors**| Ultrasonic Transducer| Time of Flight (ToF) | ADPS9960 Gesture |
 | **Power Storage**| **18650 Battery** | Li-Po battery | CUBONIC GaN Charging Hub | Power bank |
 
-*Note: Highlighted paths indicate the finalized baseline configuration selected by Team 5 for construction.*
+
+
