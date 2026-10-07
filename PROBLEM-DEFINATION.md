@@ -13,8 +13,7 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 ### CONSTRAINTS
 * **Budget:** The total prototype development cost must not exceed **₹2,200** (optimized by utilizing wired cutouts rather than expensive wireless coils).
 * **Dimensions:** The physical footprint must remain compact for desktop placement, measuring approximately **120 mm (width) × 150 mm (length) × 85 mm (height)**.
-* **Latency:** The control loop must process sensor inputs and trigger a motor response within **1 second**.
-* **Detection Workspace:** The infrared sensor array must reliably track hand placements within an optimal range of **10 cm to 30 cm** (approx. 0.3 to 1 foot).
+* **Detection Workspace:** The infrared sensor or ADPS 9960 array must reliably track hand placements within an optimal range of **10 cm to 30 cm** (approx. 0.3 to 1 foot).
 * **Power Dynamics:** The system requires an operational battery runtime of approximately **1 hour**, with a targeted wired charging duration not exceeding **40 minutes**.
 * **Reliability Target:** The tracking firmware must achieve at least **90% accuracy** in recognizing defined directional hand movements.
 
