@@ -10,7 +10,7 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 * **Surface Compatibility:** The mechanical drivetrain operates optimally on smooth, flat indoor surfaces such as office desks and tabletops.
 
 ### CONSTRAINTS
-* **Budget:** The total prototype development cost must not exceed **₹2,200** (optimized by utilizing wired cutouts rather than expensive wireless coils).
+* **Budget:** The total prototype development cost must not exceed **₹2,200**.
 * **Dimensions:** The physical footprint must remain compact for desktop placement, measuring approximately **100 mm (width) × 130 mm (length) × 90 mm (height)**.
 * **Detection Workspace:** The infrared sensor array, ADPS 9960, ESP32 With cam must reliably track hand placements within an optimal range of **10 cm to 30 cm** (approx. 0.3 to 1 foot).
 * **Power Dynamics:** The system requires an operational battery runtime of approximately **1 hour**.
