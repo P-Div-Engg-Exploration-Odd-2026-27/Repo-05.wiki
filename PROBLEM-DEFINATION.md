@@ -8,7 +8,6 @@ Design an **automatic, hand gesture-controlled desktop companion robot** primari
 * **Responsive Articulation:** The robot detects hand position vectors and dynamically rotates its head assembly in the corresponding direction using an active servo link.
 * **Omnidirectional Locomotion:** The mobility framework drives the chassis toward or away from the user using precise Mecanum wheel vectors.
 * **Utility Storage & Charging:** The top surface features a dedicated compartment designed to hold personal electronics (such as wireless earbud cases or smartwatches) with integrated routing slots for clean, wired cable access.
-* **Signal Conditioning:** The system utilizes robust noise filtering algorithms within the firmware to prevent false triggering from ambient desk lighting.
 * **Surface Compatibility:** The mechanical drivetrain operates optimally on smooth, flat indoor surfaces such as office desks and tabletops.
 
 ### CONSTRAINTS
