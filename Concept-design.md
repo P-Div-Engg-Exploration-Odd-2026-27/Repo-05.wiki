@@ -1,13 +1,12 @@
-# Operating Modes & Variations
+## Morphological Analysis Matrix
+To implement our core operations, Team 5 evaluated multiple working mechanisms before settling on our active component baseline:
 
-## Operational Logic
-1. **Idle Mode:** Robot stays on desk awaiting proximity detection.
-2. **Hand Detection:** Front IR/ToF sensor registers proximity.
-3. **Follow Mode:** Head tracks hand movement via SG90 servo while mecanum wheels adjust posture.
-4. **Dock & Charge Mode:** Device placed on wireless charging plate triggers charging sequence.
-
-## Aesthetic Variants
-- **Minimal White:** Modern desk aesthetic with subtle blue lighting.
-- **Gaming Edition:** Dark theme with full RGB accents.
-- **Wooden Finish:** Matte wood-grain textured body enclosure.
-- **RGB Glow:** Accent light bars around front bumper and wheel wells.
+| Subfunction | Option/Means 1 | Option/Means 2 | Option/Means 3 | Option/Means 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Movement** | **Mecanum Wheels** | Tank Treads / Belts | Standard Wheels | Four legged gait system |
+| **Charging** | **USB Wired Port** |  Wireless Pad | Magnetic Coupling | 
+| **Sound** | **Buzzer/Beeper** | Audio Speaker | Synth Module | Siren |
+| **Drive Motors** | **BO Motor** | DC Motor | Stepper Motor | Continuous Servo |
+| **Rotating Head** | **SG90 Servo** | Brushless Motor | Stepper Motor | Direct Drive |
+| **Hand Tracking**| **IR Array Sensors**| Ultrasonic Transducer| Time of Flight (ToF) | ADPS9960 Gesture |
+| **Power Storage**| **18650 Battery** | Li-Po battery | CUBONIC GaN Charging Hub | Power bank |
